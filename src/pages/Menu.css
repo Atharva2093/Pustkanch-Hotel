@@ -1,0 +1,79 @@
+#menucard {
+  max-width: 30em;
+  flex-direction:row;
+  border: 0;
+  box-shadow: 0 7px 7px rgba(0, 0, 0, 0.18);
+  margin: 1em auto;
+}
+
+.card.dark {
+  color: #fff;
+}
+
+.card.card.bg-light-subtle .card-title {
+  color: dimgrey;
+}
+
+.card img {
+  max-width: 150px; /* Set the width to 100% to fit the container */
+  height: auto; /* Maintain the aspect ratio of the image */
+  margin: auto;
+  padding: 0.5em;
+  border-radius: 0.7em;
+  max-height: 120px; /* You can adjust the maximum height as needed */
+  object-fit: fill;
+}
+
+.card-body {
+  display: flex;
+  flex-wrap: wrap; /* Allow wrapping to create two columns */
+  justify-content: space-between;
+}
+
+.text-section {
+  max-width: 70%;
+}
+
+.cta-section {
+  max-width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.cta-section .btn {
+  padding: 0.4em 0.6em;
+}
+
+.card.bg-light-subtle .cta-section .btn {
+  background-color: #fffe;
+  border-color: #0e0e0e;
+}
+.parent-menu{
+  display: grid;
+  grid-template-columns: repeat(2,minmax(300px,1fr));
+  grid-gap:1rem;
+}
+
+
+@media screen and (max-width: 475px) {
+  #menucard {
+    font-size: 0.9em;
+  }
+  .parent-menu{
+    display: grid;
+    grid-template-columns: repeat(1,minmax(300px,1fr));
+    grid-gap:1rem;
+  }
+  
+}
+@media screen and (max-width: 767px) {
+  /* Add any necessary media queries for screens less than 767px width */
+  .parent-menu{
+    display: grid;
+    grid-template-columns: repeat(1,minmax(300px,1fr));
+    grid-gap:1rem;
+  }
+  
+}

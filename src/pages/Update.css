@@ -1,0 +1,110 @@
+.parent-update {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-column-gap: 10px;
+    justify-content: center;
+    margin: 0 auto;
+  }
+  
+  .child-update {
+    border-radius: 15px;
+  }
+  
+  .updateimg {
+    width: 100%;
+    max-height: 210px;
+    object-fit: contain ;
+  }
+  
+  .child-update .text-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    max-width: 100%;
+    padding: 10px;
+  }
+  .child-update:hover {
+    transform: translateY(-5px);
+  }
+  #sharebtn {
+    float: right;
+    margin: 2px;
+  }
+  
+  h1 {
+    color: #8f2a34;
+   
+    margin: 5px 0;
+  }
+  
+  h4 {
+    color: #8f2a34;
+   
+    margin: 5px 0;
+  }
+  
+  .image-container {
+    width: 100%;
+    height: 400px; 
+    overflow: hidden;
+  }
+  
+  /* .updateimg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  } */
+  
+  
+  @media only screen and (max-width: 767px) {
+    .parent-update {
+      display: grid;
+      grid-template-columns: repeat(1, 1fr);
+      grid-column-gap: 10px;
+      justify-content: center;
+    }
+  
+    .child-update .text-container {
+      padding: 5px;
+    }
+  }
+  
+  .offnav {
+    font-size: 20px;
+    margin: auto;
+    letter-spacing: 1px;
+    word-spacing: 3px;
+  }
+  
+  .offbody {
+    margin-top: -15px;
+  }
+  
+  .offnavmargin {
+    margin-top: -15px;
+  }
+  
+  .facebook {
+    font-size: 38px;
+    padding: 5px;
+    margin: 5px;
+  }
+  
+  .whatsapp {
+    font-size: 38px;
+    padding: 5px;
+    margin: 5px;
+  }
+  
+  .instagram {
+    font-size: 38px;
+    padding: 5px;
+    margin: 5px;
+  }
+  
+  .content {
+    margin-top: 10px;
+  }
+ 
