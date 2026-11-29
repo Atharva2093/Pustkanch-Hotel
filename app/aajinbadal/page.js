@@ -6,7 +6,7 @@ import { aaji } from "@/data/content";
 import { awards, awardsHighlight, media } from "@/data/collections";
 
 export const metadata = pageMeta({
-  title: "आजी विषयी",
+  title: "आजी विषयी – Bhimabai Jondhale",
   description: "पुस्तकांची आई: सौ. भीमाबाई संपत जोंधळे — खाद्यसंस्कृतीत वाचन चळवळीच्या प्रणेत्या, महाराष्ट्र शासन ‘भाषा संवर्धक’ पुरस्कार सन्मानीत.",
   path: "/aajinbadal/",
   image: "/images/aaji.webp",

@@ -4,7 +4,7 @@ import { pageMeta } from "@/lib/meta";
 import { articles } from "@/data/articles";
 
 export const metadata = pageMeta({
-  title: "Articles",
+  title: "Articles & Magazine Features",
   description: "आजीचं पुस्तकांचं हॉटेल आणि भीमाबाई जोंधळे यांच्यावर विविध वृत्तपत्रे, मासिके आणि पुस्तकांत प्रसिद्ध झालेले लेख.",
   path: "/articles/",
 });

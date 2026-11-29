@@ -4,8 +4,8 @@ import { site } from "@/data/site";
 import { menuRequests, menuSections } from "@/data/menu";
 
 export const metadata = pageMeta({
-  title: "Menu",
-  description: "आजीचं पुस्तकांचं हॉटेल मेनू — नाशिकची मिसळ, पिठलं भाकरी, हंडी स्पेशल, भाज्या, राईस, न्याहारी, चहा आणि बरेच काही.",
+  title: "Menu & Prices – Misal, Pithla Bhakri",
+  description: "Pure veg menu with prices at Pustakanch Hotel, Nashik. आजीचं पुस्तकांचं हॉटेल मेनू: नाशिकची मिसळ, पिठलं भाकरी, हंडी स्पेशल, न्याहारी, चहा.",
   path: "/menu/",
 });
 

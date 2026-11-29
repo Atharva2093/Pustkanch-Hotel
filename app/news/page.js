@@ -4,7 +4,7 @@ import { formatDate, pageMeta } from "@/lib/meta";
 import { news } from "@/data/news";
 
 export const metadata = pageMeta({
-  title: "News",
+  title: "News – Bhimabai Jondhale's Reading Movement",
   description: "आजीचं पुस्तकांचं हॉटेल आणि भीमाबाई जोंधळे यांच्या वाचन चळवळीबद्दल प्रसिद्ध झालेल्या बातम्या.",
   path: "/news/",
   image: news[0]?.image.src,

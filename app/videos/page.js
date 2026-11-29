@@ -7,7 +7,7 @@ import { videos as curated } from "@/data/videos";
 import { channelUploads, mergeVideos } from "@/lib/youtube";
 
 export const metadata = pageMeta({
-  title: "Videos",
+  title: "Videos – BBC, Loksatta & News Features",
   description: "आजीचं पुस्तकांचं हॉटेल आणि भीमाबाई जोंधळे यांच्यावरील बीबीसी, लोकसत्ता, महाराष्ट्र टाइम्स, साम टीव्ही आणि इतर व्हिडिओ.",
   path: "/videos/",
 });

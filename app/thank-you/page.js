@@ -2,7 +2,7 @@ import Link from "next/link";
 import { PageHead } from "@/components/ui";
 
 // FormSubmit redirects here (`_next`) after a Contact or Feedback message is sent.
-export const metadata = { title: "धन्यवाद", robots: { index: false } };
+export const metadata = { title: "धन्यवाद", robots: { index: false }, alternates: {} };
 
 export default function ThankYou() {
   return (

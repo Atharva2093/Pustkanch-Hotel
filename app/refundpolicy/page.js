@@ -1,7 +1,7 @@
 import { PageHead } from "@/components/ui";
 import { pageMeta } from "@/lib/meta";
 
-export const metadata = pageMeta({ title: "Refund Policy", description: "Refund policy for Pustakanch Hotel.", path: "/refundpolicy/" });
+export const metadata = pageMeta({ title: "Refund Policy", description: "Refund and cancellation policy of Pustakanch Hotel Relax Corner, Ozar, Nashik.", path: "/refundpolicy/" });
 
 export default function Refund() {
   return (

@@ -6,6 +6,9 @@ export const site = {
   tagline: "खाद्यसंस्कृतीत वाचनसंस्कृती रुजवणारं जगातलं पहिलं हॉटेल",
   description:
     "Pustakanch Hotel, Nashik — the world's first hotel that grows a reading culture alongside food culture. Vegetarian Maharashtrian food and 5,000+ books, founded in 2010 by Smt. Bhimabai Sampat Jondhale.",
+  // Meta description: under 160 characters, keyword-first.
+  metaDescription:
+    "Pustakanch Hotel, Nashik: pure veg Maharashtrian restaurant near Ozar on the Mumbai-Agra Highway. Misal, thali and 5,000+ books to read while you eat.",
   founded: "2010-12-30",
   phone: "+919922946622",
   phoneDisplay: "+91 99229 46622",

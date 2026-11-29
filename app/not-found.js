@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { PageHead } from "@/components/ui";
-export const metadata = { title: "Page not found", robots: { index: false } };
+export const metadata = { title: "Page not found", robots: { index: false }, alternates: {} };
 export default function NotFound() {
   return (
     <div className="wrap">

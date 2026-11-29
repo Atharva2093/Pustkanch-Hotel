@@ -2,7 +2,7 @@ import Icon from "@/components/Icon";
 import { pageMeta } from "@/lib/meta";
 import { site } from "@/data/site";
 
-export const metadata = pageMeta({ title: "Connect", description: "All Pustakanch Hotel links in one place.", path: "/qr/" });
+export const metadata = pageMeta({ title: "Connect", description: "Pustakanch Hotel, Nashik: menu, Google Maps directions, WhatsApp, Instagram, YouTube and contact links in one place.", path: "/qr/" });
 
 export default function QR() {
   const links = [{ name: "pustakanchhotel.com", icon: "globe", href: "/" }, ...site.social];

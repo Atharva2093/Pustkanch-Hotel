@@ -14,10 +14,11 @@ const base = pageMeta({ path: "/" });
 export const metadata = {
   ...base,
   metadataBase: new URL(site.url),
-  title: { default: `${site.nameMr} | ${site.name}, Nashik`, template: `%s | ${site.nameMr}` },
+  title: { default: `${site.name} Nashik | ${site.nameMr} – Veg Restaurant, Ozar`, template: `%s | ${site.nameMr}, Nashik` },
   applicationName: site.nameMr,
-  keywords: ["Pustakanch Hotel", "Pustakancha Hotel", "पुस्तकांचं हॉटेल", "Aajicha Hotel", "Nashik", "Ozar", "Relax Corner", "Bhimabai Jondhale"],
-  twitter: { card: "summary", title: site.nameMr, description: site.tagline, images: ["/images/og-logo.png"] },
+  keywords: ["Pustakanch Hotel", "Pustakancha Hotel", "पुस्तकांचं हॉटेल", "आजीचं पुस्तकांचं हॉटेल", "Aajicha Hotel", "veg restaurant Nashik", "restaurant near Ozar", "Mumbai-Agra Highway restaurant", "Nashik misal", "book cafe Nashik", "Relax Corner", "Bhimabai Jondhale"],
+  formatDetection: { telephone: false },
+  twitter: { card: "summary", title: site.nameMr, description: site.metaDescription, images: ["/images/og-logo.png"] },
   icons: { icon: "/favicon.ico", apple: "/logo192.png" },
 };
 

@@ -1,7 +1,7 @@
 import { PageHead } from "@/components/ui";
 import { pageMeta } from "@/lib/meta";
 
-export const metadata = pageMeta({ title: "Terms and Conditions", description: "Terms and conditions for using pustakanchhotel.com.", path: "/termsandcondition/" });
+export const metadata = pageMeta({ title: "Terms and Conditions", description: "Terms and conditions for using pustakanchhotel.com, the website of Pustakanch Hotel Relax Corner, Nashik.", path: "/termsandcondition/" });
 
 export default function Terms() {
   return (

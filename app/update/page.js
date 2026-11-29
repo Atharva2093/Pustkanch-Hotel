@@ -6,7 +6,7 @@ import { site } from "@/data/site";
 import { updates } from "@/data/collections";
 
 export const metadata = pageMeta({
-  title: "Updates",
+  title: "Latest Updates & Events",
   description: "आजीचं पुस्तकांचं हॉटेल — Instagram वरील ताज्या घडामोडी, कार्यक्रम आणि फोटो.",
   path: "/update/",
 });

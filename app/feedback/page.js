@@ -2,7 +2,7 @@ import MailForm from "@/components/MailForm";
 import { PageHead } from "@/components/ui";
 import { pageMeta } from "@/lib/meta";
 
-export const metadata = pageMeta({ title: "Feedback", description: "Share your experience of Pustakanch Hotel with us.", path: "/feedback/" });
+export const metadata = pageMeta({ title: "Feedback", description: "Ate at Pustakanch Hotel, Ozar, Nashik? Tell us about the food, the books and your visit. Your feedback goes straight to the hotel.", path: "/feedback/" });
 
 export default function Feedback() {
   return (

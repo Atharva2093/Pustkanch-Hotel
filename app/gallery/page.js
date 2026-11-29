@@ -3,7 +3,7 @@ import { pageMeta } from "@/lib/meta";
 import { awardPhotos, gallery } from "@/data/collections";
 
 export const metadata = pageMeta({
-  title: "Gallery",
+  title: "Gallery – Poetry Wall, Books & Awards",
   description: "आजीचं पुस्तकांचं हॉटेल — कवितेची भिंत, नाशिक दर्शन, पुस्तकांची मांडणी आणि भीमाबाई जोंधळे यांच्या पुरस्कारांचे क्षण.",
   path: "/gallery/",
 });

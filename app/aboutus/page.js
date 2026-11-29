@@ -3,7 +3,7 @@ import { pageMeta } from "@/lib/meta";
 import { about } from "@/data/content";
 
 export const metadata = pageMeta({
-  title: "About Us",
+  title: "About Us – Veg Restaurant & Library",
   description: "Pustakanch Hotel, founded in 2010 by Smt. Bhimabai Sampat Jondhale, serves vegetarian Indian food alongside a library of 5,000+ books.",
   path: "/aboutus/",
 });

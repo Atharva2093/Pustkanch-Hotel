@@ -2,7 +2,8 @@ import Link from "next/link";
 import Icon from "@/components/Icon";
 import MailForm from "@/components/MailForm";
 import { SectionTitle } from "@/components/ui";
-import { JsonLd, restaurantLd } from "@/lib/meta";
+import { JsonLd, faqLd, restaurantLd, websiteLd } from "@/lib/meta";
+import { faq } from "@/data/faq";
 import { site } from "@/data/site";
 import { abhinav, concept, heroSlides, services } from "@/data/content";
 import { socialWork } from "@/data/collections";
@@ -21,6 +22,8 @@ export default function Home() {
   return (
     <>
       <JsonLd data={restaurantLd} />
+      <JsonLd data={websiteLd} />
+      <JsonLd data={faqLd} />
 
       <section className="hero" aria-label={site.nameMr}>
         <div className="slides">
@@ -32,7 +35,7 @@ export default function Home() {
         <div className="hero__card">
           <img className="hero__logo" src="/images/logo.webp" width="76" height="61" alt="" />
           <h1>
-            <img className="hero__word" src="/images/wordmark.webp" width="900" height="155" alt="आजीचं पुस्तकांचं हॉटेल" />
+            <img className="hero__word" src="/images/wordmark.webp" width="900" height="155" alt="आजीचं पुस्तकांचं हॉटेल – Pustakanch Hotel, Nashik" />
           </h1>
           <img className="hero__relax" src="/images/relax-corner.webp" width="601" height="127" alt="रिलॅक्स कॉर्नर" />
           <p className="hero__tag">{site.tagline}</p>
@@ -111,6 +114,18 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="section" aria-labelledby="faq">
+        <SectionTitle kicker="प्रश्नोत्तरे" id="faq">Frequently asked questions</SectionTitle>
+        <div className="faq">
+          {faq.map((f) => (
+            <details key={f.q}>
+              <summary><h3>{f.q}</h3></summary>
+              <p>{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
       <div className="duo">
       <section className="section" aria-labelledby="visit">
         <SectionTitle kicker="We're here for you" id="visit">Visit us</SectionTitle>
@@ -127,6 +142,8 @@ export default function Home() {
             <div><strong>Opening hours</strong><p>{site.hours.label}</p></div>
           </div>
         </div>
+        <iframe className="map" src={site.mapEmbed} title="Pustakanch Hotel on Google Maps" loading="lazy"
+          referrerPolicy="no-referrer-when-downgrade" width="600" height="300" />
       </section>
 
       <section className="section" aria-labelledby="contact">
