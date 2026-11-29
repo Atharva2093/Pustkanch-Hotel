@@ -1,0 +1,13 @@
+// Cloudflare Worker that serves the static export in out/ (no Worker code, assets only).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pustkanch-hotel",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./out",
+    // /about → /about/ to match Next's trailingSlash: true
+    "html_handling": "auto-trailing-slash",
+    // unknown URLs get out/404.html with a real 404 status
+    "not_found_handling": "404-page"
+  }
+}

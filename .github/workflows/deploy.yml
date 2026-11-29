@@ -1,4 +1,4 @@
-name: Deploy to Cloudflare Pages
+name: Deploy to Cloudflare Workers
 
 on:
   push:
@@ -16,7 +16,6 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
-      deployments: write
     steps:
       - name: Check Cloudflare secrets
         env:
@@ -37,5 +36,4 @@ jobs:
           wranglerVersion: "4.169.1" # the action's default (3.90) is outdated
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy out --project-name=${{ vars.CLOUDFLARE_PROJECT_NAME || 'pustakanch-hotel' }} --branch=main
-          gitHubToken: ${{ secrets.GITHUB_TOKEN }}
+          command: deploy # Worker serving out/ as static assets; see wrangler.jsonc
