@@ -1,0 +1,147 @@
+import Link from "next/link";
+import Icon from "@/components/Icon";
+import MailForm from "@/components/MailForm";
+import { SectionTitle } from "@/components/ui";
+import { JsonLd, restaurantLd } from "@/lib/meta";
+import { site } from "@/data/site";
+import { abhinav, concept, heroSlides, services } from "@/data/content";
+import { socialWork } from "@/data/collections";
+
+export const metadata = { alternates: { canonical: "/" } };
+
+function Stars({ value }) {
+  return (
+    <span className="stars" aria-hidden="true">
+      {[1, 2, 3, 4, 5].map((i) => <Icon key={i} name="star" size={15} className={i <= Math.round(value) ? "" : "off"} />)}
+    </span>
+  );
+}
+
+export default function Home() {
+  return (
+    <>
+      <JsonLd data={restaurantLd} />
+
+      <section className="hero" aria-label={site.nameMr}>
+        <div className="slides">
+          {heroSlides.map((s, i) => (
+            <img key={s.src} src={s.src} alt={s.alt} width={s.w} height={s.h}
+              fetchPriority={i === 0 ? "high" : undefined} loading={i === 0 ? "eager" : "lazy"} />
+          ))}
+        </div>
+        <div className="hero__card">
+          <img className="hero__logo" src="/images/logo.webp" width="76" height="61" alt="" />
+          <h1>
+            <img className="hero__word" src="/images/wordmark.webp" width="900" height="155" alt="आजीचं पुस्तकांचं हॉटेल" />
+          </h1>
+          <img className="hero__relax" src="/images/relax-corner.webp" width="601" height="127" alt="रिलॅक्स कॉर्नर" />
+          <p className="hero__tag">{site.tagline}</p>
+          <div className="actions">
+            <a className="action" href={`tel:${site.phone}`}><Icon name="phone" /> Call</a>
+            <a className="action" href={site.whatsapp} target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" /> WhatsApp</a>
+            <a className="action" href={site.maps} target="_blank" rel="noopener noreferrer"><Icon name="pin" /> Directions</a>
+          </div>
+        </div>
+      </section>
+
+      <section className="section" aria-labelledby="concept">
+        <SectionTitle kicker="Our idea" id="concept">संकल्पना</SectionTitle>
+        <p className="concept">{concept}</p>
+        <Link className="btn btn--ghost" href="/aajinbadal/">आजी विषयी वाचा <Icon name="arrow" size={16} /></Link>
+      </section>
+
+      <section className="section" aria-labelledby="abhinav">
+        <SectionTitle kicker="What makes us different" id="abhinav">अभिनव प्रयोग</SectionTitle>
+        <div className="rail">
+          {abhinav.map((a) => (
+            <article className="card" key={a.title}>
+              <img src={a.image} alt={a.title} width="900" height="675" loading="lazy" />
+              <div className="card__body">
+                <h3>{a.title}</h3>
+                <p>{a.text}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="section" aria-labelledby="services">
+        <SectionTitle kicker="Services" id="services">आमच्या सुविधा</SectionTitle>
+        <ul className="grid-2" style={{ listStyle: "none", padding: 0, margin: 0 }}>
+          {services.map((s) => (
+            <li key={s.title}>
+              <figure className="tile">
+                <img src={s.image} alt="" width="400" height="400" loading="lazy" />
+                <figcaption>{s.title}</figcaption>
+              </figure>
+            </li>
+          ))}
+        </ul>
+        <p className="lead" style={{ marginTop: 16 }}>Planning a celebration, school visit or corporate meet?</p>
+        <div className="row" style={{ marginTop: 10 }}>
+          <a className="btn btn--primary" href={`tel:${site.phone}`}><Icon name="phone" size={18} /> Call to plan</a>
+          <a className="btn btn--ghost" href={site.whatsapp} target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" size={18} /> WhatsApp</a>
+        </div>
+      </section>
+
+      {socialWork.length > 0 && (
+        <section className="section" aria-labelledby="samajik">
+          <SectionTitle kicker="Social responsibility" id="samajik">सामाजिक दायित्व</SectionTitle>
+          <div className="rail">
+            {socialWork.map((w) => (
+              <article className="card" key={w.id}>
+                {w.image && <img src={w.image} alt="" width="900" height="675" loading="lazy" />}
+                <div className="card__body"><h3>{w.title}</h3><p>{w.description}</p></div>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <section className="section" aria-labelledby="rating">
+        <SectionTitle kicker="Loved by guests" id="rating">Our rating</SectionTitle>
+        <div className="ratings">
+          {site.ratings.map((r) => (
+            <div className="rating" key={r.name}>
+              <b>{r.value}</b>
+              <Stars value={r.value} />
+              <div className="muted">{r.name}</div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <div className="duo">
+      <section className="section" aria-labelledby="visit">
+        <SectionTitle kicker="We're here for you" id="visit">Visit us</SectionTitle>
+        <div className="info">
+          <a className="info__item" href={site.maps} target="_blank" rel="noopener noreferrer" style={{ textDecoration: "none", color: "inherit" }}>
+            <Icon name="pin" />
+            <div>
+              <strong>Address</strong>
+              <p>{site.legalName}, {site.address.street}, {site.address.city}, {site.address.region}, India – {site.address.postalCode}</p>
+            </div>
+          </a>
+          <div className="info__item">
+            <Icon name="clock" />
+            <div><strong>Opening hours</strong><p>{site.hours.label}</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section" aria-labelledby="contact">
+        <SectionTitle kicker="Say hello" id="contact">Contact us</SectionTitle>
+        <MailForm
+          subject="Message from pustakanchhotel.com"
+          fields={[
+            { name: "name", label: "Name", required: true, autoComplete: "name" },
+            { name: "phone", label: "Phone", type: "tel", autoComplete: "tel", inputMode: "tel", maxLength: 15 },
+            { name: "email", label: "Email", type: "email", autoComplete: "email", inputMode: "email" },
+            { name: "message", label: "Message", type: "textarea", required: true },
+          ]}
+        />
+      </section>
+      </div>
+    </>
+  );
+}
