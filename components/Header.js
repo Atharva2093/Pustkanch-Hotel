@@ -22,21 +22,21 @@ export default function Header() {
           <img src="/images/wordmark.webp" width="150" height="26" alt={site.nameMr} className="brand__word" />
         </Link>
         <LangToggle />
-        <a href={`tel:${site.phone}`} className="icon-btn" aria-label="Call the hotel">
+        <a href={`tel:${site.phone}`} className="icon-btn" aria-label="हॉटेलला फोन करा">
           <Icon name="phone" />
         </a>
-        <button type="button" className="icon-btn" aria-label="Open menu" aria-haspopup="dialog"
+        <button type="button" className="icon-btn" aria-label="मेनू उघडा" aria-haspopup="dialog"
           onClick={() => drawer.current?.showModal()}>
           <Icon name="menu" />
         </button>
       </div>
 
-      <dialog ref={drawer} className="drawer" aria-label="Site menu"
+      <dialog ref={drawer} className="drawer" aria-label="साइट मेनू"
         onClick={(e) => e.target === drawer.current && drawer.current.close()}>
         <div className="drawer__panel">
           <div className="drawer__top">
             <img src="/images/wordmark.webp" width="150" height="26" alt={site.nameMr} />
-            <button type="button" className="icon-btn" aria-label="Close menu" onClick={() => drawer.current?.close()}>
+            <button type="button" className="icon-btn" aria-label="मेनू बंद करा" onClick={() => drawer.current?.close()}>
               <Icon name="close" />
             </button>
           </div>
@@ -53,8 +53,8 @@ export default function Header() {
             </ul>
           </nav>
           <div className="drawer__cta">
-            <a className="btn btn--primary" href={`tel:${site.phone}`}><Icon name="phone" size={18} /> Call</a>
-            <a className="btn btn--ghost" href={site.whatsapp} target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" size={18} /> WhatsApp</a>
+            <a className="btn btn--primary" href={`tel:${site.phone}`}><Icon name="phone" size={18} /> फोन करा</a>
+            <a className="btn btn--ghost" href={site.whatsapp} target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" size={18} /> व्हॉट्सअ‍ॅप</a>
           </div>
         </div>
       </dialog>

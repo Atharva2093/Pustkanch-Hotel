@@ -3,7 +3,7 @@ import { site } from "@/data/site";
 
 // Plain HTML form posted straight to FormSubmit (formsubmit.co), which emails the hotel.
 // Uses the FormSubmit alias (site.formsubmitId) so the email address isn't in the page. No JavaScript needed.
-export default function MailForm({ subject, fields, submitLabel = "Send" }) {
+export default function MailForm({ subject, fields, submitLabel = "पाठवा" }) {
   return (
     <form className="form" action={`https://formsubmit.co/${site.formsubmitId}`} method="POST">
       <input type="hidden" name="_subject" value={subject} />
@@ -22,7 +22,7 @@ export default function MailForm({ subject, fields, submitLabel = "Send" }) {
       ))}
 
       <button type="submit" className="btn btn--primary btn--block"><Icon name="mail" size={18} /> {submitLabel}</button>
-      <p className="form__note">Your message goes straight to the hotel.</p>
+      <p className="form__note">तुमचा संदेश थेट हॉटेलकडे पोहोचतो.</p>
     </form>
   );
 }

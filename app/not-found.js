@@ -4,10 +4,10 @@ export const metadata = { title: "Page not found", robots: { index: false }, alt
 export default function NotFound() {
   return (
     <div className="wrap">
-      <PageHead kicker="404" title="पान सापडले नाही" lead="The page you're looking for doesn't exist or has moved." />
+      <PageHead kicker="404" title="पान सापडले नाही" lead="तुम्ही शोधत असलेलं पान अस्तित्वात नाही किंवा हलवलं गेलं आहे." />
       <div className="row">
-        <Link className="btn btn--primary" href="/">Go home</Link>
-        <Link className="btn btn--ghost" href="/menu/">See the menu</Link>
+        <Link className="btn btn--primary" href="/">मुख्यपृष्ठावर जा</Link>
+        <Link className="btn btn--ghost" href="/menu/">मेनू पहा</Link>
       </div>
     </div>
   );

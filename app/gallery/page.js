@@ -11,7 +11,7 @@ export const metadata = pageMeta({
 export default function Gallery() {
   return (
     <div className="wrap">
-      <PageHead kicker="क्षणचित्रे" title="Gallery" />
+      <PageHead kicker="Gallery" title="क्षणचित्रे" />
 
       <nav aria-label="Gallery sections" className="menu-nav">
         <a className="chip" href="#hotel">हॉटेल</a>
