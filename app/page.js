@@ -44,6 +44,13 @@ export default function Home() {
             <a className="action" href={site.whatsapp} target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" /> व्हॉट्सअ‍ॅप</a>
             <a className="action" href={site.maps} target="_blank" rel="noopener noreferrer"><Icon name="pin" /> मार्ग</a>
           </div>
+          <ul className="hero__social" aria-label="सोशल मीडिया">
+            {site.social.filter((s) => ["Instagram", "Facebook", "YouTube"].includes(s.name)).map((s) => (
+              <li key={s.name}>
+                <a href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.name} title={s.name}><Icon name={s.icon} size={20} /></a>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
@@ -110,16 +117,6 @@ export default function Home() {
               <Stars value={r.value} />
               <div className="muted">{r.name}</div>
             </div>
-          ))}
-        </div>
-      </section>
-
-      <section className="section" aria-labelledby="follow">
-        <SectionTitle kicker="Stay connected" id="follow">आम्हाला फॉलो करा</SectionTitle>
-        <p className="muted" style={{ marginBottom: 14 }}>रोजच्या घडामोडी, व्हिडिओ आणि पुस्तकांच्या गोष्टींसाठी आमच्याशी जोडले जा.</p>
-        <div className="row">
-          {site.social.filter((s) => ["Instagram", "Facebook", "YouTube"].includes(s.name)).map((s) => (
-            <a key={s.name} className="btn btn--ghost" href={s.href} target="_blank" rel="noopener noreferrer"><Icon name={s.icon} size={18} /> {s.name}</a>
           ))}
         </div>
       </section>
