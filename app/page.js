@@ -40,9 +40,9 @@ export default function Home() {
           <img className="hero__relax" src="/images/relax-corner.webp" width="601" height="127" alt="रिलॅक्स कॉर्नर" />
           <p className="hero__tag">{site.tagline}</p>
           <div className="actions">
-            <a className="action" href={`tel:${site.phone}`}><Icon name="phone" /> Call</a>
-            <a className="action" href={site.whatsapp} target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" /> WhatsApp</a>
-            <a className="action" href={site.maps} target="_blank" rel="noopener noreferrer"><Icon name="pin" /> Directions</a>
+            <a className="action" href={`tel:${site.phone}`}><Icon name="phone" /> फोन करा</a>
+            <a className="action" href={site.whatsapp} target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" /> व्हॉट्सअ‍ॅप</a>
+            <a className="action" href={site.maps} target="_blank" rel="noopener noreferrer"><Icon name="pin" /> मार्ग</a>
           </div>
         </div>
       </section>
@@ -80,10 +80,10 @@ export default function Home() {
             </li>
           ))}
         </ul>
-        <p className="lead" style={{ marginTop: 16 }}>Planning a celebration, school visit or corporate meet?</p>
+        <p className="lead" style={{ marginTop: 16 }}>वाढदिवस, शालेय सहल किंवा कॉर्पोरेट मीटिंगचं नियोजन करताय?</p>
         <div className="row" style={{ marginTop: 10 }}>
-          <a className="btn btn--primary" href={`tel:${site.phone}`}><Icon name="phone" size={18} /> Call to plan</a>
-          <a className="btn btn--ghost" href={site.whatsapp} target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" size={18} /> WhatsApp</a>
+          <a className="btn btn--primary" href={`tel:${site.phone}`}><Icon name="phone" size={18} /> नियोजनासाठी फोन करा</a>
+          <a className="btn btn--ghost" href={site.whatsapp} target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" size={18} /> व्हॉट्सअ‍ॅप</a>
         </div>
       </section>
 
@@ -102,7 +102,7 @@ export default function Home() {
       )}
 
       <section className="section" aria-labelledby="rating">
-        <SectionTitle kicker="Loved by guests" id="rating">Our rating</SectionTitle>
+        <SectionTitle kicker="Loved by guests" id="rating">आमचं रेटिंग</SectionTitle>
         <div className="ratings">
           {site.ratings.map((r) => (
             <div className="rating" key={r.name}>
@@ -115,7 +115,7 @@ export default function Home() {
       </section>
 
       <section className="section" aria-labelledby="faq">
-        <SectionTitle kicker="प्रश्नोत्तरे" id="faq">Frequently asked questions</SectionTitle>
+        <SectionTitle kicker="प्रश्नोत्तरे" id="faq">नेहमी विचारले जाणारे प्रश्न</SectionTitle>
         <div className="faq">
           {faq.map((f) => (
             <details key={f.q}>
@@ -128,33 +128,33 @@ export default function Home() {
 
       <div className="duo">
       <section className="section" aria-labelledby="visit">
-        <SectionTitle kicker="We're here for you" id="visit">Visit us</SectionTitle>
+        <SectionTitle kicker="We're here for you" id="visit">आम्हाला भेट द्या</SectionTitle>
         <div className="info">
           <a className="info__item" href={site.maps} target="_blank" rel="noopener noreferrer" style={{ textDecoration: "none", color: "inherit" }}>
             <Icon name="pin" />
             <div>
-              <strong>Address</strong>
-              <p>{site.legalName}, {site.address.street}, {site.address.city}, {site.address.region}, India – {site.address.postalCode}</p>
+              <strong>पत्ता</strong>
+              <p>{site.legalName}, {site.address.street}, {site.address.city}, {site.address.region}, भारत – {site.address.postalCode}</p>
             </div>
           </a>
           <div className="info__item">
             <Icon name="clock" />
-            <div><strong>Opening hours</strong><p>{site.hours.label}</p></div>
+            <div><strong>वेळ</strong><p>{site.hours.label}</p></div>
           </div>
         </div>
-        <iframe className="map" src={site.mapEmbed} title="Pustakanch Hotel on Google Maps" loading="lazy"
+        <iframe className="map" src={site.mapEmbed} title="Google Maps वर पुस्तकांचं हॉटेल" loading="lazy"
           referrerPolicy="no-referrer-when-downgrade" width="600" height="300" />
       </section>
 
       <section className="section" aria-labelledby="contact">
-        <SectionTitle kicker="Say hello" id="contact">Contact us</SectionTitle>
+        <SectionTitle kicker="Say hello" id="contact">संपर्क करा</SectionTitle>
         <MailForm
           subject="Message from pustakanchhotel.com"
           fields={[
-            { name: "name", label: "Name", required: true, autoComplete: "name" },
-            { name: "phone", label: "Phone", type: "tel", autoComplete: "tel", inputMode: "tel", maxLength: 15 },
-            { name: "email", label: "Email", type: "email", autoComplete: "email", inputMode: "email" },
-            { name: "message", label: "Message", type: "textarea", required: true },
+            { name: "name", label: "नाव", required: true, autoComplete: "name" },
+            { name: "phone", label: "फोन", type: "tel", autoComplete: "tel", inputMode: "tel", maxLength: 15 },
+            { name: "email", label: "ईमेल", type: "email", autoComplete: "email", inputMode: "email" },
+            { name: "message", label: "संदेश", type: "textarea", required: true },
           ]}
         />
       </section>

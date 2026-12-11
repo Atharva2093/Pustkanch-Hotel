@@ -28,7 +28,7 @@ export const site = {
     postalCode: "422206",
     country: "IN",
   },
-  hours: { label: "Every day, 8:00 AM – 10:00 PM", opens: "08:00", closes: "22:00" },
+  hours: { label: "रोज, सकाळी ८:०० ते रात्री १०:००", opens: "08:00", closes: "22:00" },
   // Official channel. Uploads playlist id = channel id with "UC" swapped for "UU".
   instagram: { url: "https://www.instagram.com/pustakanchhotel/", handle: "pustakanchhotel" },
   youtube: { url: "https://www.youtube.com/@pustakanch_hotel", channelId: "UCbVFHCxWhmRtjI2L0SUSaIA" },
@@ -46,14 +46,14 @@ export const site = {
 
 // Site navigation, in order. Shown in the header's drawer.
 export const nav = [
-  { href: "/", label: "Home" },
-  { href: "/menu/", label: "Menu" },
-  { href: "/update/", label: "Updates" },
+  { href: "/", label: "मुख्यपृष्ठ" },
+  { href: "/menu/", label: "मेनू" },
+  { href: "/update/", label: "ताज्या घडामोडी" },
   { href: "/aajinbadal/", label: "आजी विषयी" },
-  { href: "/gallery/", label: "Gallery" },
-  { href: "/videos/", label: "Videos" },
-  { href: "/news/", label: "News" },
-  { href: "/articles/", label: "Articles" },
-  { href: "/feedback/", label: "Feedback" },
-  { href: "/aboutus/", label: "About Us" },
+  { href: "/gallery/", label: "गॅलरी" },
+  { href: "/videos/", label: "व्हिडिओ" },
+  { href: "/news/", label: "बातम्या" },
+  { href: "/articles/", label: "लेख" },
+  { href: "/feedback/", label: "अभिप्राय" },
+  { href: "/aboutus/", label: "आमच्याविषयी" },
 ];

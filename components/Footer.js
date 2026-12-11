@@ -3,13 +3,12 @@ import Icon from "./Icon";
 import { site } from "@/data/site";
 
 const links = [
-  { href: "/", label: "Home" },
-  { href: "/aboutus/", label: "About Us" },
-  { href: "/#services", label: "Services" },
-  { href: "/#contact", label: "Contact Us" },
-  { href: "/privacypolicy/", label: "Privacy Policy" },
-  { href: "/termsandcondition/", label: "Terms & Conditions" },
-  { href: "/refundpolicy/", label: "Refund Policy" },
+  { href: "/", label: "मुख्यपृष्ठ" },
+  { href: "/aboutus/", label: "आमच्याविषयी" },
+  { href: "/#services", label: "सुविधा" },
+  { href: "/#contact", label: "संपर्क" },
+  { href: "/privacypolicy/", label: "गोपनीयता धोरण" },
+  { href: "/termsandcondition/", label: "अटी व शर्ती" },
 ];
 
 export default function Footer() {
@@ -44,7 +43,7 @@ export default function Footer() {
         <a href={`tel:${site.phone}`}>{site.phoneDisplay}</a> · <a href={`mailto:${site.email}`}>{site.email}</a>
       </address>
 
-      <p className="footer__copy">© {new Date().getFullYear()} {site.legalName}. Est. 2010.</p>
+      <p className="footer__copy">© {new Date().getFullYear()} {site.legalName}. स्थापना २०१०.</p>
       </div>
     </footer>
   );

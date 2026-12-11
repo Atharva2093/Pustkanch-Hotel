@@ -6,37 +6,37 @@ export const metadata = pageMeta({ title: "Terms and Conditions", description: "
 export default function Terms() {
   return (
     <div className="wrap prose">
-      <PageHead title="Terms and Conditions" lead="Effective Date: 20-06-2023" />
-      <p>Welcome to pustakanchhotel.com!</p>
-      <p>These terms and conditions outline the rules and regulations for the use of Pustakanch Hotel Relax Corner&apos;s Website, located at pustakanchhotel.com.</p>
-      <p>By accessing this website, we assume you accept these terms and conditions. Do not continue to use pustakanchhotel.com if you do not agree to take all of the terms and conditions stated on this page.</p>
-      <h2>1. Intellectual Property Rights</h2>
-      <p>All intellectual property rights for the materials on pustakanchhotel.com are owned by Pustakanch Hotel Relax Corner and/or its licensors. All rights are reserved. You may access this website for your own personal use, subject to the restrictions set in these terms and conditions. You must not reproduce, duplicate, copy, sell, rent, or sub-license any material from pustakanchhotel.com. Republishing or redistributing content from this website is prohibited without prior written approval from Pustakanch Hotel Relax Corner.</p>
-      <h2>2. Use of Cookies</h2>
-      <p>We use cookies on pustakanchhotel.com to enhance the user experience. By accessing the website, you agree to the use of cookies in accordance with our Privacy Policy. Cookies are used to retrieve user details and enable the functionality of certain areas of the website. Some of our affiliate/advertising partners may also use cookies.</p>
-      <h2>3. User-Generated Content</h2>
-      <p>Pustakanch Hotel Relax Corner provides certain areas on the website where users can post and exchange opinions and information. Comments and user-generated content do not reflect the views and opinions of Pustakanch Hotel Relax Corner. We do not filter, edit, publish, or review Comments prior to their presence on the website. However, we reserve the right to monitor and remove any Comments that are considered inappropriate, offensive, or in violation of these terms and conditions.</p>
-      <p>By posting Comments on our website, you warrant and represent that you have the necessary licenses and consents to do so, and that the Comments do not infringe upon any intellectual property rights or contain defamatory, libelous, offensive, or unlawful material.</p>
-      <h2>4. Hyperlinking to Our Content</h2>
-      <p>We allow certain organizations to hyperlink to our website, provided they comply with the following guidelines:</p>
+      <PageHead kicker="Terms and Conditions" title="अटी व शर्ती" lead="अंमलात येण्याची तारीख: २०-०६-२०२३" />
+      <p>pustakanchhotel.com वर आपले स्वागत आहे!</p>
+      <p>या अटी व शर्ती pustakanchhotel.com येथील पुस्तकांचं हॉटेल रिलॅक्स कॉर्नरच्या वेबसाइटच्या वापराचे नियम आणि अटी स्पष्ट करतात.</p>
+      <p>ही वेबसाइट वापरून तुम्ही या अटी व शर्ती मान्य करता, असे आम्ही गृहीत धरतो. या पानावर नमूद केलेल्या सर्व अटी व शर्ती मान्य नसतील, तर pustakanchhotel.com चा वापर सुरू ठेवू नका.</p>
+      <h2>१. बौद्धिक संपदा हक्क</h2>
+      <p>pustakanchhotel.com वरील मजकुराचे सर्व बौद्धिक संपदा हक्क पुस्तकांचं हॉटेल रिलॅक्स कॉर्नर आणि/किंवा त्यांच्या परवानाधारकांकडे आहेत. सर्व हक्क राखीव आहेत. या अटी व शर्तींमधील मर्यादांनुसार तुम्ही ही वेबसाइट वैयक्तिक वापरासाठी पाहू शकता. तुम्ही pustakanchhotel.com वरील कोणताही मजकूर पुनर्निर्मित, नक्कल, कॉपी, विक्री, भाड्याने किंवा उप-परवाना देऊ नये. पुस्तकांचं हॉटेल रिलॅक्स कॉर्नरच्या पूर्व लेखी मान्यतेशिवाय या वेबसाइटवरील मजकुराचे पुनर्प्रकाशन किंवा पुनर्वितरण करण्यास मनाई आहे.</p>
+      <h2>२. कुकीजचा वापर</h2>
+      <p>वापरकर्त्याचा अनुभव सुधारण्यासाठी आम्ही pustakanchhotel.com वर कुकीज वापरतो. वेबसाइट वापरून तुम्ही आमच्या गोपनीयता धोरणानुसार कुकीजच्या वापरास संमती देता. वापरकर्त्याचे तपशील मिळवण्यासाठी आणि वेबसाइटच्या काही भागांची कार्यक्षमता सुरू करण्यासाठी कुकीज वापरल्या जातात. आमचे काही संलग्न/जाहिरात भागीदारही कुकीज वापरू शकतात.</p>
+      <h2>३. वापरकर्त्यांनी तयार केलेला मजकूर</h2>
+      <p>पुस्तकांचं हॉटेल रिलॅक्स कॉर्नर वेबसाइटवर काही ठिकाणी वापरकर्त्यांना मते आणि माहिती मांडण्याची सोय देतं. टिप्पण्या आणि वापरकर्त्यांनी तयार केलेला मजकूर हा पुस्तकांचं हॉटेल रिलॅक्स कॉर्नरचे विचार किंवा मते दर्शवत नाही. आम्ही टिप्पण्या वेबसाइटवर दिसण्यापूर्वी त्या तपासत, संपादित किंवा प्रकाशित करत नाही. मात्र अनुचित, आक्षेपार्ह किंवा या अटी व शर्तींचे उल्लंघन करणाऱ्या टिप्पण्यांवर लक्ष ठेवण्याचा आणि त्या काढून टाकण्याचा अधिकार आम्ही राखून ठेवतो.</p>
+      <p>आमच्या वेबसाइटवर टिप्पण्या पोस्ट करून तुम्ही हमी देता आणि घोषित करता की त्यासाठी आवश्यक परवाने आणि संमती तुमच्याकडे आहेत, आणि त्या टिप्पण्या कोणत्याही बौद्धिक संपदा हक्कांचे उल्लंघन करत नाहीत किंवा त्यात बदनामीकारक, आक्षेपार्ह अथवा बेकायदेशीर मजकूर नाही.</p>
+      <h2>४. आमच्या मजकुराला दुवा (हायपरलिंक) देणे</h2>
+      <p>खालील मार्गदर्शक तत्त्वांचे पालन केल्यास आम्ही काही संस्थांना आमच्या वेबसाइटला दुवा देण्याची परवानगी देतो:</p>
       <ul>
-        <li>Government agencies, search engines, news organizations, and online directory distributors may link to our website in a manner that is not deceptive and does not falsely imply sponsorship, endorsement, or approval of the linking party and its products/services.</li>
-        <li>We may consider and approve link requests from commonly-known consumer and/or business information sources, dot.com community sites, charities, online directory distributors, internet portals, accounting/law/consulting firms, educational institutions, and trade associations.</li>
-        <li>Organizations must inform us by sending an e-mail and wait for a response before linking to our website.</li>
-        <li>Approved organizations may hyperlink to our website using our corporate name, the URL being linked to, or any other description that makes sense within the context of their site.</li>
-        <li>No use of Pustakanch Hotel Relax Corner&apos;s logo or artwork is allowed for linking without a trademark license agreement.</li>
+        <li>सरकारी संस्था, सर्च इंजिन, वृत्तसंस्था आणि ऑनलाइन डिरेक्टरी वितरक आमच्या वेबसाइटला असा दुवा देऊ शकतात जो फसवा नसेल आणि दुवा देणाऱ्या पक्षाच्या किंवा त्याच्या उत्पादनांच्या/सेवांच्या प्रायोजकत्वाचा, समर्थनाचा किंवा मान्यतेचा खोटा आभास निर्माण करणार नाही.</li>
+        <li>सुप्रसिद्ध ग्राहक आणि/किंवा व्यावसायिक माहिती स्रोत, डॉट-कॉम कम्युनिटी साइट्स, धर्मादाय संस्था, ऑनलाइन डिरेक्टरी वितरक, इंटरनेट पोर्टल्स, अकाउंटिंग/कायदा/सल्लागार संस्था, शैक्षणिक संस्था आणि व्यापारी संघटना यांच्या दुव्याच्या विनंत्यांचा आम्ही विचार करून त्या मान्य करू शकतो.</li>
+        <li>संस्थांनी आमच्या वेबसाइटला दुवा देण्यापूर्वी आम्हाला ईमेल पाठवून कळवावे आणि आमच्या उत्तराची प्रतीक्षा करावी.</li>
+        <li>मान्यता मिळालेल्या संस्था आमचे कॉर्पोरेट नाव, दुवा दिला जाणारा URL किंवा त्यांच्या साइटच्या संदर्भात योग्य ठरेल असे इतर वर्णन वापरून आमच्या वेबसाइटला दुवा देऊ शकतात.</li>
+        <li>ट्रेडमार्क परवाना करारावाचून पुस्तकांचं हॉटेल रिलॅक्स कॉर्नरचा लोगो किंवा कलाकृती दुवा देण्यासाठी वापरण्यास परवानगी नाही.</li>
       </ul>
-      <h2>5. Content Liability</h2>
-      <p>We shall not be held responsible for any content that appears on your website. By linking to our website, you agree to protect and defend us against any claims arising from your website. Links should not be interpreted as libelous, obscene, criminal, or in violation of any third party rights.</p>
-      <h2>6. Reservation of Rights</h2>
-      <p>We reserve the right to request the removal of any links or specific link to our website. We may amend these terms and conditions and our linking policy at any time. By continuing to link to our website, you agree to be bound by and comply with the updated terms and conditions.</p>
-      <h2>7. Removal of Links</h2>
-      <p>If you find any offensive links on our website, please contact us, and we will consider your request. While we are not obligated to remove the links, we will assess the situation and respond accordingly.</p>
-      <h2>8. Disclaimer</h2>
-      <p>We make every effort to ensure the information on pustakanchhotel.com is correct and up to date. However, we do not warrant the completeness, accuracy, or availability of the website and its content. We exclude all representations, warranties, and conditions related to the website&apos;s use. We do not limit or exclude liability for death or personal injury, fraud or fraudulent misrepresentation, or any liabilities that cannot be excluded under applicable law.</p>
-      <p>By using pustakanchhotel.com, you agree that Pustakanch Hotel Relax Corner will not be liable for any loss or damage of any nature.</p>
-      <p>These terms and conditions constitute the entire agreement between you and Pustakanch Hotel Relax Corner regarding the use of pustakanchhotel.com and supersede any prior agreements or understandings.</p>
-      <p>If you have any questions or concerns about these terms and conditions, please contact us.</p>
+      <h2>५. मजकुराची जबाबदारी</h2>
+      <p>तुमच्या वेबसाइटवर दिसणाऱ्या कोणत्याही मजकुरासाठी आम्ही जबाबदार धरले जाणार नाही. आमच्या वेबसाइटला दुवा देऊन तुम्ही तुमच्या वेबसाइटमुळे उद्भवणाऱ्या कोणत्याही दाव्यांपासून आमचे संरक्षण करण्यास आणि आमची बाजू मांडण्यास सहमती देता. दुव्यांचा अर्थ बदनामीकारक, अश्लील, गुन्हेगारी स्वरूपाचा किंवा तिसऱ्या पक्षाच्या हक्कांचे उल्लंघन करणारा असा लावला जाऊ नये.</p>
+      <h2>६. अधिकारांचे राखीवपण</h2>
+      <p>आमच्या वेबसाइटला दिलेले कोणतेही दुवे किंवा विशिष्ट दुवा काढून टाकण्याची विनंती करण्याचा अधिकार आम्ही राखून ठेवतो. आम्ही या अटी व शर्ती आणि आमचे दुवा धोरण कधीही बदलू शकतो. आमच्या वेबसाइटला दुवा देणे सुरू ठेवून तुम्ही अद्ययावत अटी व शर्तींना बांधील राहण्यास आणि त्यांचे पालन करण्यास सहमती देता.</p>
+      <h2>७. दुवे काढून टाकणे</h2>
+      <p>आमच्या वेबसाइटवर तुम्हाला काही आक्षेपार्ह दुवे आढळल्यास, कृपया आमच्याशी संपर्क साधा; आम्ही तुमच्या विनंतीचा विचार करू. दुवे काढून टाकणे आमच्यावर बंधनकारक नसले, तरी आम्ही परिस्थितीचे मूल्यांकन करून त्यानुसार उत्तर देऊ.</p>
+      <h2>८. अस्वीकरण</h2>
+      <p>pustakanchhotel.com वरील माहिती अचूक आणि अद्ययावत असावी यासाठी आम्ही सर्वतोपरी प्रयत्न करतो. तथापि, वेबसाइट आणि तिच्या मजकुराची परिपूर्णता, अचूकता किंवा उपलब्धता याची आम्ही हमी देत नाही. वेबसाइटच्या वापराशी संबंधित सर्व प्रतिपादने, हमी आणि अटी आम्ही वगळतो. मृत्यू किंवा वैयक्तिक इजा, फसवणूक किंवा फसवी दिशाभूल, किंवा लागू कायद्यानुसार वगळता येणार नाहीत अशा कोणत्याही जबाबदाऱ्या आम्ही मर्यादित किंवा वगळत नाही.</p>
+      <p>pustakanchhotel.com वापरून तुम्ही मान्य करता की कोणत्याही प्रकारच्या नुकसानीसाठी पुस्तकांचं हॉटेल रिलॅक्स कॉर्नर जबाबदार असणार नाही.</p>
+      <p>pustakanchhotel.com च्या वापराबाबत तुमच्या आणि पुस्तकांचं हॉटेल रिलॅक्स कॉर्नर यांच्यातील संपूर्ण करार या अटी व शर्तींमध्ये समाविष्ट आहे आणि त्या पूर्वीचे कोणतेही करार किंवा समजुती रद्दबातल ठरवतात.</p>
+      <p>या अटी व शर्तींविषयी तुमचे काही प्रश्न किंवा शंका असल्यास, कृपया आमच्याशी संपर्क साधा.</p>
     </div>
   );
 }

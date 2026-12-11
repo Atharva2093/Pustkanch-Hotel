@@ -7,15 +7,15 @@ export const metadata = pageMeta({ title: "Feedback", description: "Ate at Pusta
 export default function Feedback() {
   return (
     <div className="wrap">
-      <PageHead kicker="अभिप्राय" title="Feedback" lead="How was your food, and your book? We read every message." />
+      <PageHead kicker="Feedback" title="अभिप्राय" lead="जेवण आणि पुस्तक कसं वाटलं? आम्ही प्रत्येक संदेश वाचतो." />
       <MailForm
         subject="Feedback for Pustakanch Hotel"
-        submitLabel="Send feedback"
+        submitLabel="अभिप्राय पाठवा"
         fields={[
-          { name: "name", label: "Full name", required: true, autoComplete: "name" },
-          { name: "phone", label: "Phone", type: "tel", autoComplete: "tel", inputMode: "tel", maxLength: 15 },
-          { name: "email", label: "Email", type: "email", autoComplete: "email", inputMode: "email" },
-          { name: "feedback", label: "Feedback", type: "textarea", required: true, placeholder: "Write here…" },
+          { name: "name", label: "पूर्ण नाव", required: true, autoComplete: "name" },
+          { name: "phone", label: "फोन", type: "tel", autoComplete: "tel", inputMode: "tel", maxLength: 15 },
+          { name: "email", label: "ईमेल", type: "email", autoComplete: "email", inputMode: "email" },
+          { name: "feedback", label: "अभिप्राय", type: "textarea", required: true, placeholder: "इथे लिहा…" },
         ]}
       />
     </div>

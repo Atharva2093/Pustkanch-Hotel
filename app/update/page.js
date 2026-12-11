@@ -15,12 +15,12 @@ export default function Updates() {
   const list = [...updates].sort((a, b) => b.date.localeCompare(a.date));
   return (
     <div className="wrap">
-      <PageHead kicker="ताज्या घडामोडी" title="Updates" />
+      <PageHead kicker="Updates" title="ताज्या घडामोडी" />
 
       <section className="insta" aria-labelledby="insta-t">
         <div className="insta__head">
           <h2 id="insta-t"><Icon name="instagram" size={22} /> @{site.instagram.handle}</h2>
-          <a className="btn btn--primary" href={site.instagram.url} target="_blank" rel="noopener noreferrer">Follow</a>
+          <a className="btn btn--primary" href={site.instagram.url} target="_blank" rel="noopener noreferrer">फॉलो करा</a>
         </div>
         {/* Instagram's own profile embed: always shows the latest posts, no API key or rebuild needed. */}
         <iframe className="insta__feed" src={`${site.instagram.url}embed/`} title={`@${site.instagram.handle} Instagram posts`}

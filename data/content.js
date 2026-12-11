@@ -4,7 +4,7 @@ export const concept =
   "हॉटेलमध्ये आल्यावर जेवणाची ऑर्डर येइपर्यंत पुस्तकाशी मैत्री व्हावी अन् त्यातून वाचनाची गोडी लागावी, या संकल्पनेतून उभे राहिलेले ‘पुस्तकांचे हॉटेल’ वाचन चळवळीला एक नवी दिशा देत आहे. मोबाइलचा मर्यादित वापर करून प्रत्येकाने वाचनाकडे वळावे ही आजीची आग्रही भूमिका आहे";
 
 export const heroSlides = [
-  { src: "/images/storefront.webp", alt: "आजीचं पुस्तकांचं हॉटेल — storefront on the Mumbai-Agra highway", w: 680, h: 510 },
+  { src: "/images/storefront.webp", alt: "आजीचं पुस्तकांचं हॉटेल — storefront on the Mumbai-Agra highway", w: 1200, h: 901 },
   { src: "/images/interior.webp", alt: "Inside the hotel: books, poetry wall and Nashik photographs", w: 680, h: 382 },
 ];
 
@@ -127,22 +127,22 @@ export const aaji = {
 
 export const about = [
   {
-    text: "Welcome to the “Pustkanch Hotel”, where you may enjoy delicious food and reading. “Pustkanch Hotel”, founded on DEC 30, 2010, by Smt. Bhimabai Sampat Jondhale, also known as \"Pustkanchi Aai\" (Mother of Books), is a retreat for individuals who value exquisite food and the wonderful pleasure of immersing themselves in a good book.",
+    text: "‘पुस्तकांचं हॉटेल’मध्ये आपले स्वागत आहे, जिथे तुम्हाला रुचकर जेवणाचा आणि वाचनाचा आनंद एकत्र घेता येतो. ३० डिसेंबर २०१० रोजी ‘पुस्तकांची आई’ म्हणून ओळखल्या जाणाऱ्या श्रीमती भीमाबाई संपत जोंधळे यांनी सुरू केलेले हे हॉटेल चविष्ट जेवणाची आणि चांगल्या पुस्तकात रमण्याच्या सुंदर आनंदाची कदर करणाऱ्यांसाठी हक्काचा विसावा आहे.",
   },
   {
-    heading: "Menu",
-    text: "We believe in nourishing both the mind and the body at “Pustkanch Hotel”. Our menu features a wide variety of delectable Indian vegetarian dishes that are lovingly made using fresh, locally sourced ingredients. Every dish is intended to tantalise your taste buds and satisfy your appetite, giving you a wonderfully flavorful experience that nurtures your soul.",
+    heading: "मेनू",
+    text: "‘पुस्तकांचं हॉटेल’मध्ये मन आणि शरीर दोन्हींचं पोषण व्हावं, अशी आमची भावना आहे. आमच्या मेनूमध्ये स्थानिक ताज्या साहित्यापासून प्रेमाने बनवलेले भारतीय शाकाहारी पदार्थ आहेत. प्रत्येक पदार्थ तुमच्या जिभेला तृप्त करण्यासाठी आणि भूक भागवण्यासाठी बनवलेला असून तो तुम्हाला मनाला तृप्त करणारा चवदार अनुभव देतो.",
   },
   {
-    heading: "Literary Ambiance",
-    text: "We are dedicated to developing a literary atmosphere, which makes “Pustkanch Hotel” unique. Within our pleasant entity, you'll find dedicated places covered with bookcases with a vast collection of literary jewels from all genres. Our assortment includes works for readers of all ages and interests, ranging from fascinating novels to thought-provoking non-fiction and delightful children's storybooks. You can browse our library, relax, and lose yourself in the world of words as you indulge in our mouthwatering meals.",
+    heading: "वाचनाचं वातावरण",
+    text: "वाचनाचं वातावरण जोपासणं हेच ‘पुस्तकांचं हॉटेल’चं वेगळेपण आहे. आमच्या हॉटेलमध्ये सर्व प्रकारच्या साहित्यरत्नांच्या मोठ्या संग्रहाने भरलेल्या कपाटांची खास जागा आहे. कादंबऱ्या, विचार करायला लावणारं वैचारिक लेखन आणि लहान मुलांच्या गोष्टींची पुस्तकं अशा सर्व वयोगटांतील आणि आवडीनिवडींच्या वाचकांसाठी आमच्याकडे पुस्तकं आहेत. आमच्या रुचकर जेवणाचा आस्वाद घेताना तुम्ही पुस्तकं चाळू शकता, निवांत बसू शकता आणि शब्दांच्या दुनियेत हरवून जाऊ शकता.",
   },
   {
-    heading: "Community Engagement",
-    text: "Pustkanch Hotel is not just a place to dine; it's a hub for community engagement and cultural activities. We regularly host a multitude of events, including book clubs, author readings, poetry nights, and cultural showcases. These events provide platforms for literature enthusiasts, artists, and thinkers to come together, exchange ideas, and celebrate the beauty of the written word. Join us for an enriching experience that goes beyond the plate and nourishes your mind.",
+    heading: "समाजाशी नातं",
+    text: "‘पुस्तकांचं हॉटेल’ हे केवळ जेवण्याचं ठिकाण नाही, तर समाजाशी जोडलं जाण्याचं आणि सांस्कृतिक उपक्रमांचं केंद्र आहे. आम्ही नियमितपणे पुस्तक मंडळं, लेखकांचं वाचन, कवितांच्या मैफली आणि सांस्कृतिक कार्यक्रम आयोजित करतो. साहित्यप्रेमी, कलाकार आणि विचारवंतांना एकत्र येऊन विचारांची देवाणघेवाण करण्यासाठी आणि शब्दांचं सौंदर्य साजरं करण्यासाठी हे व्यासपीठ मिळतं. ताटापलीकडे जाणाऱ्या, मनाला समृद्ध करणाऱ्या अनुभवासाठी आमच्याकडे या.",
   },
   {
-    heading: "Social Impact",
-    text: "Beyond our passion for good cuisine and reading, “Pustkanch Hotel” is committed to having a constructive influence on society. We are actively involved in social work activities, collaborating with local charities and organisations to support causes that benefit communities. With our efforts, we hope to change the world, one book at a time. We passionately believe in the transformational power of books and information. Visit “Pustkanch Hotel” to experience a unique blend of culinary delights and literary culture. Try our savoury vegetarian Indian food, get lost in the exhilaration of reading, and join our lively neighborhood. We look forward to welcoming you as we celebrate the harmonious combination of cuisine, books, and a shared passion for cultural experiences.",
+    heading: "सामाजिक बांधिलकी",
+    text: "उत्तम जेवण आणि वाचनाच्या आवडीपलीकडे, समाजावर सकारात्मक प्रभाव टाकण्यासाठी ‘पुस्तकांचं हॉटेल’ बांधील आहे. आम्ही स्थानिक सेवाभावी संस्थांसोबत मिळून समाजहिताच्या कामांना पाठबळ देणाऱ्या सामाजिक उपक्रमांमध्ये सक्रिय सहभाग घेतो. एका वेळी एक पुस्तक, अशा प्रकारे जग बदलण्याची आमची आशा आहे. पुस्तकांच्या आणि ज्ञानाच्या परिवर्तनशक्तीवर आमचा ठाम विश्वास आहे. खाद्यसंस्कृती आणि वाचनसंस्कृतीचा अनोखा संगम अनुभवण्यासाठी ‘पुस्तकांचं हॉटेल’ला भेट द्या. आमचं चविष्ट शाकाहारी भारतीय जेवण चाखा, वाचनाच्या आनंदात हरवून जा आणि आमच्या उत्साही परिवाराचा भाग व्हा. जेवण, पुस्तकं आणि सांस्कृतिक अनुभवांच्या सामायिक आवडीचा हा सुरेल मेळ साजरा करताना तुमचं स्वागत करण्यासाठी आम्ही उत्सुक आहोत.",
   },
 ];

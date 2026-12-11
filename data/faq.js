@@ -7,44 +7,44 @@ const addr = `${site.address.street}, ${site.address.city}, ${site.address.regio
 
 export const faq = [
   {
-    q: "What is Pustakanch Hotel in Nashik?",
-    a: `Pustakanch Hotel (आजीचं पुस्तकांचं हॉटेल, Relax Corner) is a pure vegetarian Maharashtrian restaurant on the Mumbai–Agra Highway near Ozar, Nashik. Smt. Bhimabai Sampat Jondhale started it in 2010. Each table has books instead of a menu card, and there are 5,000+ books to read while you wait for your food.`,
+    q: "नाशिकमधील पुस्तकांचं हॉटेल (Pustakanch Hotel, Nashik) म्हणजे काय?",
+    a: "पुस्तकांचं हॉटेल (आजीचं पुस्तकांचं हॉटेल, रिलॅक्स कॉर्नर) हे नाशिकजवळ ओझर येथे मुंबई–आग्रा महामार्गावर असलेलं शुद्ध शाकाहारी मराठमोळं रेस्टॉरंट आहे. सौ. भीमाबाई संपत जोंधळे यांनी २०१० मध्ये ते सुरू केलं. प्रत्येक टेबलवर मेनू कार्डऐवजी पुस्तकं असतात आणि जेवण येईपर्यंत वाचण्यासाठी ५,०००+ पुस्तकं उपलब्ध आहेत.",
   },
   {
-    q: "Does Pustakanch Hotel have rooms to stay?",
-    a: "No. In Marathi, “hotel” (हॉटेल) means a restaurant. Pustakanch Hotel is a restaurant and reading space, and it does not offer rooms or overnight stays.",
+    q: "पुस्तकांचं हॉटेलमध्ये राहण्यासाठी खोल्या (rooms) आहेत का?",
+    a: "नाही. मराठीत ‘हॉटेल’ म्हणजे उपाहारगृह. पुस्तकांचं हॉटेल हे रेस्टॉरंट आणि वाचनाची जागा आहे; इथे खोल्या किंवा मुक्कामाची सोय नाही.",
   },
   {
-    q: "Where is Pustakanch Hotel located?",
-    a: `${site.legalName}, ${addr}. It is on the Mumbai–Agra Highway at the 10th mile, near Ozar. Open Google Maps for directions.`,
+    q: "पुस्तकांचं हॉटेल कुठे आहे? (Restaurant near Ozar, Nashik)",
+    a: `${site.legalName}, ${addr}. हे हॉटेल मुंबई–आग्रा महामार्गावर १० व्या मैलावर, ओझरजवळ आहे. मार्ग पाहण्यासाठी Google Maps उघडा.`,
   },
   {
-    q: "What are the opening hours?",
-    a: `Pustakanch Hotel is open ${site.hours.label.toLowerCase()}.`,
+    q: "हॉटेल किती वेळ उघडं असतं? (Opening hours)",
+    a: `पुस्तकांचं हॉटेल ${site.hours.label} उघडं असतं.`,
   },
   {
-    q: "Is the food vegetarian?",
-    a: "Yes. The menu is pure vegetarian (शुद्ध शाकाहारी) village-style Maharashtrian food.",
+    q: "जेवण शाकाहारी (veg) आहे का?",
+    a: "हो. मेनू पूर्णपणे शुद्ध शाकाहारी असून गावरान पद्धतीचं मराठमोळं जेवण मिळतं.",
   },
   {
-    q: "What food is Pustakanch Hotel known for?",
-    a: "Nashik misal, pithla bhakri, handi specials, vegetables, rice dishes, breakfast and tea. The full menu with prices is on the Menu page.",
+    q: "पुस्तकांचं हॉटेल कोणत्या पदार्थांसाठी प्रसिद्ध आहे?",
+    a: "नाशिकची मिसळ (Nashik misal), पिठलं भाकरी (pithla bhakri), हंडी स्पेशल, भाज्या, भाताचे प्रकार, नाश्ता आणि चहा. किमतींसह संपूर्ण मेनू मेनू पानावर आहे.",
   },
   {
-    q: "How much does a meal cost?",
-    a: `Menu items cost between ₹${Math.min(...prices)} and ₹${Math.max(...prices)}. See the Menu page for every dish and price.`,
+    q: "जेवणासाठी किती खर्च येतो?",
+    a: `मेनूमधील पदार्थ ₹${Math.min(...prices)} ते ₹${Math.max(...prices)} या किमतींत मिळतात. प्रत्येक पदार्थ आणि किंमत मेनू पानावर पहा.`,
   },
   {
-    q: "Is there a discount for reading?",
-    a: "Yes. If you deposit your mobile phone and read a book while you wait, you get 10% off the bill. Orders take about 15–20 minutes to prepare.",
+    q: "वाचनासाठी सवलत मिळते का?",
+    a: "हो. जेवण येईपर्यंत मोबाइल जमा करून पुस्तक वाचलं, तर बिलावर १०% सवलत मिळते. ऑर्डर तयार होण्यासाठी साधारण १५–२० मिनिटं लागतात.",
   },
   {
-    q: "Can I host a celebration, meeting or school visit here?",
-    a: `Yes. The hotel hosts celebrations, corporate meetings, school and college visits, talk shows, senior citizen trips and cultural programmes. Call ${site.phoneDisplay} or message on WhatsApp to plan your visit.`,
+    q: "इथे समारंभ, मीटिंग किंवा शालेय सहल आयोजित करता येते का?",
+    a: `हो. हॉटेलमध्ये समारंभ, कॉर्पोरेट मीटिंग, शाळा-महाविद्यालयांच्या सहली, टॉक शो, ज्येष्ठ नागरिकांच्या सहली आणि सांस्कृतिक कार्यक्रम होतात. नियोजनासाठी ${site.phoneDisplay} वर फोन करा किंवा व्हॉट्सअ‍ॅपवर संदेश पाठवा.`,
   },
   {
-    q: "How do I contact Pustakanch Hotel?",
-    a: `Call ${site.phoneDisplay}, send a WhatsApp message, or email ${site.email}.`,
+    q: "पुस्तकांचं हॉटेलशी संपर्क कसा साधायचा?",
+    a: `${site.phoneDisplay} वर फोन करा, व्हॉट्सअ‍ॅप संदेश पाठवा किंवा ${site.email} वर ईमेल करा.`,
   },
 ];
 
