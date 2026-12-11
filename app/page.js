@@ -114,6 +114,16 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="section" aria-labelledby="follow">
+        <SectionTitle kicker="Stay connected" id="follow">आम्हाला फॉलो करा</SectionTitle>
+        <p className="muted" style={{ marginBottom: 14 }}>रोजच्या घडामोडी, व्हिडिओ आणि पुस्तकांच्या गोष्टींसाठी आमच्याशी जोडले जा.</p>
+        <div className="row">
+          {site.social.filter((s) => ["Instagram", "Facebook", "YouTube"].includes(s.name)).map((s) => (
+            <a key={s.name} className="btn btn--ghost" href={s.href} target="_blank" rel="noopener noreferrer"><Icon name={s.icon} size={18} /> {s.name}</a>
+          ))}
+        </div>
+      </section>
+
       <section className="section" aria-labelledby="faq">
         <SectionTitle kicker="प्रश्नोत्तरे" id="faq">नेहमी विचारले जाणारे प्रश्न</SectionTitle>
         <div className="faq">
