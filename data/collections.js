@@ -157,7 +157,7 @@ export const media = [
 
 /** @type {{ image: string, description: string, w: number, h: number }[]} */
 export const gallery = [
-  { image: "/images/storefront.webp", description: "आजीचं पुस्तकांचं हॉटेल — Relax Corner, Ozar", w: 1200, h: 901 },
+  { image: "/images/storefront-v2.webp", description: "आजीचं पुस्तकांचं हॉटेल — Relax Corner, Ozar", w: 1200, h: 901 },
   { image: "/images/interior.webp", description: "हॉटेलमधील वाचनाचा कोपरा", w: 680, h: 382 },
   { image: "/images/abhinav/table.webp", description: "मेनू कार्ड ऐवजी पुस्तकांची मांडणी", w: 900, h: 675 },
   { image: "/images/abhinav/kavita.webp", description: "कवितेची भिंत", w: 900, h: 675 },
