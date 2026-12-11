@@ -47,7 +47,7 @@ export default function Home() {
           <ul className="hero__social" aria-label="सोशल मीडिया">
             {site.social.filter((s) => ["Instagram", "Facebook", "YouTube"].includes(s.name)).map((s) => (
               <li key={s.name}>
-                <a href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.name} title={s.name}><Icon name={s.icon} size={28} /></a>
+                <a href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.name} title={s.name}><Icon name={s.icon} size={34} /></a>
               </li>
             ))}
           </ul>
