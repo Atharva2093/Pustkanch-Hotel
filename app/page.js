@@ -44,6 +44,13 @@ export default function Home() {
             <a className="action" href={site.whatsapp} target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" /> व्हॉट्सअ‍ॅप</a>
             <a className="action" href={site.maps} target="_blank" rel="noopener noreferrer"><Icon name="pin" /> मार्ग</a>
           </div>
+          <ul className="hero__social" aria-label="सोशल मीडिया">
+            {site.social.filter((s) => ["Instagram", "Facebook", "YouTube"].includes(s.name)).map((s) => (
+              <li key={s.name}>
+                <a href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.name} title={s.name}><Icon name={s.icon} size={34} /></a>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

@@ -204,6 +204,9 @@ html:has(.drawer[open]) { overflow: hidden; }
   transition: background-color 150ms var(--ease);
 }
 .action:hover { background: var(--accent-soft); color: var(--on-soft); }
+.hero__social { list-style: none; margin: 18px 0 0; padding: 0; display: flex; justify-content: center; gap: 16px; }
+.hero__social a { display: grid; place-items: center; width: 72px; height: 72px; border-radius: 50%; border: 1px solid var(--line); background: var(--card); color: var(--accent-ink); transition: background-color 150ms var(--ease), color 150ms var(--ease); }
+.hero__social a:hover { background: var(--accent-soft); color: var(--on-soft); }
 .concept { font-size: 1.0625rem; }
 
 /* ---------- Cards / grids ---------- */
@@ -494,7 +497,7 @@ html:has(.drawer[open]) { overflow: hidden; }
   .btn--primary:hover { background: var(--accent-ink); }
   .btn--ghost:hover { border-color: var(--accent); }
 
-  .hero { display: grid; grid-template-columns: 1.35fr 1fr; gap: 40px; align-items: center; padding: 40px var(--gutter) 24px; }
+  .hero { display: grid; grid-template-columns: 1.35fr 1fr; gap: 40px; align-items: center; padding: 68px var(--gutter) 24px; }
   .slides { aspect-ratio: 4 / 3; max-height: none; border-radius: 20px; }
   .hero__card { margin: 0; max-width: none; padding: 40px 36px 32px; }
   .hero__logo { margin: -100px auto 16px; width: 132px; height: 132px; padding: 26px; }

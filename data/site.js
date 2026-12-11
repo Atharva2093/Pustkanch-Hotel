@@ -38,7 +38,7 @@ export const site = {
   ],
   social: [
     { name: "Instagram", icon: "instagram", href: "https://www.instagram.com/pustakanchhotel/" },
-    { name: "Facebook", icon: "facebook", href: "https://www.facebook.com/pustakanchhotel" },
+    { name: "Facebook", icon: "facebook", href: "https://www.facebook.com/pustakanchhotel/" },
     { name: "YouTube", icon: "youtube", href: "https://www.youtube.com/@pustakanch_hotel" },
     { name: "WhatsApp", icon: "whatsapp", href: "https://whatsapp.com/channel/0029Va6XxU1Ae5VxoB0RW41I" },
   ],

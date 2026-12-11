@@ -4,7 +4,7 @@ export const concept =
   "हॉटेलमध्ये आल्यावर जेवणाची ऑर्डर येइपर्यंत पुस्तकाशी मैत्री व्हावी अन् त्यातून वाचनाची गोडी लागावी, या संकल्पनेतून उभे राहिलेले ‘पुस्तकांचे हॉटेल’ वाचन चळवळीला एक नवी दिशा देत आहे. मोबाइलचा मर्यादित वापर करून प्रत्येकाने वाचनाकडे वळावे ही आजीची आग्रही भूमिका आहे";
 
 export const heroSlides = [
-  { src: "/images/storefront.webp", alt: "आजीचं पुस्तकांचं हॉटेल — storefront on the Mumbai-Agra highway", w: 1200, h: 901 },
+  { src: "/images/storefront-v2.webp", alt: "आजीचं पुस्तकांचं हॉटेल — storefront on the Mumbai-Agra highway", w: 1200, h: 901 },
   { src: "/images/interior.webp", alt: "Inside the hotel: books, poetry wall and Nashik photographs", w: 680, h: 382 },
 ];
 
