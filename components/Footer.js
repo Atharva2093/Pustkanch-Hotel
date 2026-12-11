@@ -9,7 +9,6 @@ const links = [
   { href: "/#contact", label: "Contact Us" },
   { href: "/privacypolicy/", label: "Privacy Policy" },
   { href: "/termsandcondition/", label: "Terms & Conditions" },
-  { href: "/refundpolicy/", label: "Refund Policy" },
 ];
 
 export default function Footer() {

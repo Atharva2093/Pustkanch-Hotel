@@ -37,7 +37,6 @@ export default async function Videos() {
         <div>
           <p className="kicker">Our YouTube channel</p>
           <h2 id="channel-t">आमचे YouTube चॅनेल</h2>
-          <p className="muted">चॅनेलवर नवीन व्हिडिओ आला की तो इथे आपोआप दिसतो.</p>
         </div>
         <a className="btn btn--primary" href={`${site.youtube.url}?sub_confirmation=1`} target="_blank" rel="noopener noreferrer">
           <Icon name="youtube" size={18} /> Subscribe

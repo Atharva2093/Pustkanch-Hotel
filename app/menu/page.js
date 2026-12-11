@@ -33,7 +33,7 @@ export default function Menu() {
   return (
     <div className="wrap">
       <JsonLd data={menuLd} />
-      <PageHead kicker="Menu" title="मेनू" lead="शुद्ध शाकाहारी गावरान चव — जेवणाबरोबर एक पुस्तक." />
+      <PageHead kicker="Menu" title="मेनू" lead="आजीच्या हातची अस्सल गावरान चव, शुद्ध शाकाहारी — ताटासोबत वाचनाचीही मेजवानी." />
 
       <aside className="requests" aria-labelledby="vinanti">
         <h2 id="vinanti">✻ विनंती ✻</h2>
