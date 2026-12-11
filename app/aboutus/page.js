@@ -11,15 +11,15 @@ export const metadata = pageMeta({
 export default function About() {
   return (
     <div className="wrap prose">
-      <PageHead kicker="Since 2010" title="About Us" />
-      <img className="portrait" src="/images/interior.webp" width="680" height="382" alt="Bookshelves and poetry frames inside the hotel" />
+      <PageHead kicker="२०१० पासून" title="आमच्याविषयी" />
+      <img className="portrait" src="/images/interior.webp" width="680" height="382" alt="हॉटेलमधील पुस्तकांची कपाटं आणि कवितांच्या फ्रेम्स" />
       {about.map((s) => (
         <section key={s.text.slice(0, 20)}>
           {s.heading && <h2>{s.heading}</h2>}
           <p>{s.text}</p>
         </section>
       ))}
-      <p className="muted" style={{ textAlign: "right" }}>— Pustkanch Hotel Relax Corner</p>
+      <p className="muted" style={{ textAlign: "right" }}>— पुस्तकांचं हॉटेल रिलॅक्स कॉर्नर</p>
     </div>
   );
 }
