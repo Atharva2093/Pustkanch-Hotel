@@ -42,13 +42,13 @@ export const abhinav = [
 ];
 
 export const services = [
-  { title: "आनंदाचे क्षण (सेलिब्रेशन)", text: "Host your parties and events with us!", image: "/images/services/party.webp" },
+  { title: "अक्षरबाग (आनंदाची जागा)", text: "Host your parties and events with us!", image: "/images/services/party.webp" },
   { title: "संवादिनी (कार्पोरेट मिटिंग्स्)", text: "Conduct meetings in our comfortable spaces.", image: "/images/services/meet.webp" },
   { title: "नवी दिशा (स्कूल/कॉलेज व्हिजीट)", text: "Organize educational visits for students.", image: "/images/services/visit.webp" },
   { title: "हितगुज (टॉक शोज्‌)", text: "Enjoy engaging talk shows and discussions.", image: "/images/services/talk.webp" },
   { title: "सांजसावली (सिनिअर सिटीजन ट्रिप)", text: "Tailored services for our beloved seniors.", image: "/images/services/old.webp" },
   { title: "मुक्तांगण (लेडीज स्पेशल)", text: "Exclusive services and programs for women.", image: "/images/services/women.webp" },
-  { title: "अक्षर पुस्तकालय (बुक स्टोअर्स)", text: "Explore a wide range of books in our store.", image: "/images/services/book.webp" },
+  { title: "अमृतवेल (पुस्तकांचे दालन)", text: "Explore a wide range of books in our store.", image: "/images/services/book.webp" },
   { title: "उत्सव कलागुणांचा (कल्चरल स्पेस)", text: "Celebrate cultural activities and book launches in our space.", image: "/images/services/bookpb.webp" },
 ];
 
